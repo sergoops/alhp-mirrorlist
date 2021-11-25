@@ -1,0 +1,15 @@
+##
+## ALHP repository mirrorlist
+## Updated on 2021-11-25
+## https://git.harting.dev/anonfunc/alhp-mirrorlist
+##
+
+## Worldwide (Cloudfare)
+Server = https://alhp.krautflare.de/$repo/os/$arch/
+
+## Europe
+#Server = https://alhp.harting.dev/$repo/os/$arch/
+
+## North America
+#Server = https://www.gardling.com/alhp/$repo/os/$arch/
+
