@@ -3,11 +3,11 @@
 Mirrors for [ALHP](https://git.harting.dev/ALHP/ALHP.GO).
 
 ## Issues with current mirrors
-If some mirror is out of date or simply not reachable anymore, please [open an issue](https://git.harting.dev/ALHP/alhp-mirrorlist/issues/new).
+If some mirror is out of sync or not reachable anymore, please [open an issue](https://git.harting.dev/ALHP/alhp-mirrorlist/issues/new).
 
-## How to become a Mirror
+## Setup your own Mirror
 
-### Mirroring via rsync
+### rsync
 
 **source**: `rsync://alhp.harting.dev/alhp`\
 **lastupdate**: `https://alhp.harting.dev/lastupdate`\
@@ -17,4 +17,4 @@ I highly recommend using [this script from Archlinux](https://gitlab.archlinux.o
 
 You are free to mirror only some march or exclude `/logs`, [see line 90](https://gitlab.archlinux.org/archlinux/infrastructure/-/blob/a4a8a640d821acdb95e72770ea0632beffb28df9/roles/syncrepo/files/syncrepo-template.sh#L90) of said script above.
 
-If you have set up a new mirror, open a PR here in this repo adding your mirror to `mirrorlist` under the appropriate region.
+If you have set up a new mirror, open a PR here in this repo adding your mirror to `mirrorlist` under the appropriate region (continent is detailed enough for our current mirror density).
