@@ -1,4 +1,5 @@
 # ALHP Mirrorlist
+[![AUR version](https://img.shields.io/aur/version/alhp-mirrorlist)](https://aur.archlinux.org/packages/alhp-mirrorlist/)
 
 Mirrors for [ALHP](https://git.harting.dev/ALHP/ALHP.GO).
 
