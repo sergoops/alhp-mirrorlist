@@ -1,11 +1,15 @@
 ##
 ## ALHP repository mirrorlist
-## Updated on 2022-09-23
+## Updated on 2022-10-11
 ## https://git.harting.dev/ALHP/alhp-mirrorlist
 ##
 ## There is an IPFS mirror available.
 ## Setup instructions in /etc/pacman.d/alhp-mirrorlist.ipfs.
 ##
 
+## Worldwide (Cloudfare)
+Server = https://alhp.krautflare.de/$repo/os/$arch/
+
 ## Europe
 Server = https://alhp.harting.dev/$repo/os/$arch/
+
