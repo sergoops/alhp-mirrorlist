@@ -12,4 +12,4 @@ Server = https://alhp.krautflare.de/$repo/os/$arch/
 
 ## Europe
 Server = https://alhp.harting.dev/$repo/os/$arch/
-
+Server = https://mirror.sunred.org/alhp/$repo/os/$arch/
