@@ -12,7 +12,7 @@
 
 ## Europe
 #Server = https://mirror.sunred.org/alhp/$repo/os/$arch/
-#Server = https://alhp.panibrez.com/$repo/os/$arch/
+Server = https://alhp.panibrez.com/$repo/os/$arch/
 Server = https://alhp.dev/$repo/os/$arch/
 
 ## Asia
