@@ -1,7 +1,7 @@
 ##
 ## ALHP repository mirrorlist
-## Updated on 2022-12-25
-## https://git.harting.dev/ALHP/alhp-mirrorlist
+## Updated on 2023-03-01
+## https://somegit.dev/ALHP/alhp-mirrorlist
 ##
 ## There is an IPFS mirror available.
 ## Setup instructions in /etc/pacman.d/alhp-mirrorlist.ipfs.
@@ -13,7 +13,7 @@ Server = https://alhp.krautflare.de/$repo/os/$arch/
 ## Europe
 Server = https://mirror.sunred.org/alhp/$repo/os/$arch/
 Server = https://alhp.panibrez.com/$repo/os/$arch/
-Server = https://alhp.harting.dev/$repo/os/$arch/
+Server = https://alhp.dev/$repo/os/$arch/
 
 ## Asia
 Server = https://mirrors.shanghaitech.edu.cn/alhp/$repo/os/$arch/
