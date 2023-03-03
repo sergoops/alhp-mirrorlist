@@ -1,6 +1,6 @@
 ##
 ## ALHP repository mirrorlist
-## Updated on 2023-03-01
+## Updated on 2023-03-03
 ## https://somegit.dev/ALHP/alhp-mirrorlist
 ##
 ## There is an IPFS mirror available.
@@ -8,7 +8,7 @@
 ##
 
 ## Worldwide (Cloudfare)
-#Server = https://alhp.krautflare.de/$repo/os/$arch/
+Server = https://alhp.krautflare.de/$repo/os/$arch/
 
 ## Europe
 Server = https://mirror.sunred.org/alhp/$repo/os/$arch/
