@@ -16,4 +16,4 @@ Server = https://alhp.panibrez.com/$repo/os/$arch/
 Server = https://alhp.dev/$repo/os/$arch/
 
 ## Asia
-#Server = https://mirrors.shanghaitech.edu.cn/alhp/$repo/os/$arch/
+Server = https://mirrors.shanghaitech.edu.cn/alhp/$repo/os/$arch/
