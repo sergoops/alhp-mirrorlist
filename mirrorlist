@@ -18,3 +18,4 @@ Server = https://alhp.dev/$repo/os/$arch/
 ## Asia
 Server = https://mirrors.shanghaitech.edu.cn/alhp/$repo/os/$arch/
 Server = https://mirror.nju.edu.cn/alhp/$repo/os/$arch/
+Server = https://mirror.sjtu.edu.cn/alhp/$repo/os/$arch/
