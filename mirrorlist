@@ -1,13 +1,14 @@
 ##
 ## ALHP repository mirrorlist
-## Updated on 2024-02-08
+## Updated on 2024-06-15
 ## https://somegit.dev/ALHP/alhp-mirrorlist
 ##
 ## There is an IPFS mirror available.
 ## Setup instructions in /etc/pacman.d/alhp-mirrorlist.ipfs.
 ##
 
-## Worldwide (Cloudfare)
+## Worldwide (CDN)
+Server = https://cdn.alhp.dev/$repo/os/$arch/
 Server = https://alhp.krautflare.de/$repo/os/$arch/
 
 ## Europe
