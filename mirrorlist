@@ -1,6 +1,6 @@
 ##
 ## ALHP repository mirrorlist
-## Updated on 2024-06-15
+## Updated on 2024-07-24
 ## https://somegit.dev/ALHP/alhp-mirrorlist
 ##
 ## There is an IPFS mirror available.
@@ -18,7 +18,7 @@ Server = https://alhp.dev/$repo/os/$arch/
 Server = https://mirrors.dotsrc.org/alhp/$repo/os/$arch/
 
 ## Asia
-Server = https://mirror.twds.com.tw/alhp/$repo/os/$arch/
 Server = https://mirrors.shanghaitech.edu.cn/alhp/$repo/os/$arch/
 Server = https://mirror.nju.edu.cn/alhp/$repo/os/$arch/
 Server = https://mirror.sjtu.edu.cn/alhp/$repo/os/$arch/
+Server = https://mirror.twds.com.tw/alhp/$repo/os/$arch/
